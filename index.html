@@ -7,6 +7,7 @@
   <title>NIKK 797 Tech — Premium Apps & Websites</title>
   <meta name="description"
     content="NIKK 797 Tech — an elite service company building state-of-the-art apps and websites for clients." />
+  <link rel="icon" type="image/png" href="icon/favicon1.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -115,15 +116,24 @@
 
     /* Header */
     header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 24px 0;
+      width: 100%;
+      background: rgba(5, 5, 5, 0.85);
       border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-      background: rgba(5, 5, 5, 0.9);
       position: sticky;
       top: 0;
       z-index: 100;
+      display: flex;
+      justify-content: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .header-inner {
+      width: 100%;
+      max-width: var(--max-width);
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
     }
 
     .brand {
@@ -140,26 +150,10 @@
     }
 
     .logo {
-      width: 52px;
-      height: 52px;
+      width: 44px;
+      height: 44px;
       border-radius: var(--radius-sm);
-      background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary));
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      font-size: 20px;
-      font-family: 'Outfit';
-      box-shadow: 0 8px 24px rgba(99, 102, 241, 0.4);
-      position: relative;
-    }
-
-    .logo::after {
-      content: '';
-      position: absolute;
-      inset: 0;
-      border-radius: inherit;
-      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2);
+      object-fit: contain;
     }
 
     .brand-text {
@@ -638,13 +632,13 @@
   <div class="blob blob-1"></div>
   <div class="blob blob-2"></div>
 
-  <div class="wrap">
-    <header>
+  <header>
+    <div class="header-inner">
       <a href="#" class="brand">
-        <div class="logo">N7</div>
+        <img src="icon/favicon1.png" alt="NIKK 797 Tech Logo" class="logo" />
         <div class="brand-text">
-          <div class="name">NIKK 797</div>
-          <div class="sub">Digital Solutions</div>
+          <div class="name">NIKK 797 Tech</div>
+          <!-- <div class="sub">Tech</div> -->
         </div>
       </a>
       <nav>
@@ -653,7 +647,9 @@
         <a href="#contact">Contact</a>
       </nav>
       <a href="#contact" class="btn btn-primary" style="padding: 10px 20px; font-size: 14px;">Let's Talk</a>
-    </header>
+    </div>
+  </header>
+  <div class="wrap">
 
     <main style="display: flex; flex-direction: column; gap: 120px;">
 
@@ -784,7 +780,7 @@
 
     <footer>
       <div class="footer-content">
-        <div class="logo" style="width: 40px; height: 40px; font-size: 16px;">N7</div>
+        <img src="icon/favicon1.png" alt="NIKK 797 Tech Logo" class="logo" style="width: 40px; height: 40px;" />
         <div>© <span id="yr"></span> NIKK 797 Tech. All rights reserved.</div>
         <div style="font-size: 12px; opacity: 0.6;">Designed with precision and passion.</div>
       </div>
